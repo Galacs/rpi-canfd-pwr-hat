@@ -6987,12 +6987,6 @@
 		(uuid "a88f2b0a-806c-4701-b56c-6ca87972c7f5")
 	)
 	(junction
-		(at 53.34 189.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a96ed532-7ad0-4312-9b67-38118301e56a")
-	)
-	(junction
 		(at 22.86 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7173,6 +7167,10 @@
 	(no_connect
 		(at 264.16 60.96)
 		(uuid "adecd2f5-0be5-4c54-99b2-c57cadc4916c")
+	)
+	(no_connect
+		(at 55.88 179.07)
+		(uuid "b3d25578-3653-4947-be01-1651173b79d7")
 	)
 	(no_connect
 		(at 55.88 166.37)
@@ -7413,16 +7411,6 @@
 			(type default)
 		)
 		(uuid "0d8995b2-6672-4bd2-9571-584d4ff82b59")
-	)
-	(wire
-		(pts
-			(xy 53.34 179.07) (xy 55.88 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0db443db-589e-4843-b359-3bf4b4490f47")
 	)
 	(wire
 		(pts
@@ -8046,16 +8034,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 179.07) (xy 53.34 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45c878d6-a420-44dc-aec2-5d2c5ed3a924")
-	)
-	(wire
-		(pts
 			(xy 21.59 60.96) (xy 24.13 60.96)
 		)
 		(stroke
@@ -8323,16 +8301,6 @@
 			(type default)
 		)
 		(uuid "5c9b0a34-6228-4225-97df-e176455204ac")
-	)
-	(wire
-		(pts
-			(xy 53.34 190.5) (xy 53.34 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cf62c00-0c1d-47fb-a165-6d5eec822bdf")
 	)
 	(wire
 		(pts
@@ -9203,16 +9171,6 @@
 			(type default)
 		)
 		(uuid "a668720e-6159-4947-9aa1-1626794a3a85")
-	)
-	(wire
-		(pts
-			(xy 53.34 189.23) (xy 53.34 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a872c9f2-383b-48f1-890c-f6aa93cac439")
 	)
 	(wire
 		(pts
@@ -16256,85 +16214,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 53.34 189.23 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a0590e8-43ff-40f0-8d96-e642217b7aa0")
-		(property "Reference" "#FLG02"
-			(at 51.435 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 48.26 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 53.34 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd32a8c5-a02a-4552-8ec0-8e5d1366346a")
-		)
-		(instances
-			(project "rpi-canfd-pwr-hat"
-				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+12V")
 		(at 77.47 59.69 0)
 		(unit 1)
@@ -20415,131 +20294,6 @@
 			(project "rpi-canfd-pwr-hat"
 				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
 					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 53.34 184.15 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a5f19db3-eef4-418c-bd42-de2dfac745aa")
-		(property "Reference" "R4"
-			(at 55.118 183.134 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "52k3"
-			(at 55.118 185.674 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 55.118 184.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 53.34 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "X"
-			(at 53.34 184.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C26982"
-			(at 53.34 184.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal Elec"
-			(at 53.34 184.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "0402WGF5232TCE"
-			(at 53.34 184.15 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "be375b42-7110-4da9-b872-1e16432254b7")
-		)
-		(pin "2"
-			(uuid "11dca36c-b6ea-49b2-8534-2aa7c697947a")
-		)
-		(instances
-			(project "rpi-canfd-pwr-hat"
-				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
-					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -24770,83 +24524,6 @@
 			(project "rpi-canfd-pwr-hat"
 				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 53.34 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f5cbfd0f-fe65-439d-ac02-b0352ffa7db0")
-		(property "Reference" "#PWR020"
-			(at 53.34 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND"
-			(at 57.404 193.294 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 53.34 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f766ea02-45aa-46a5-b95b-2cb47930d9b2")
-		)
-		(instances
-			(project "rpi-canfd-pwr-hat"
-				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
