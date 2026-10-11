@@ -21254,7 +21254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b82ffa1c-55e5-471b-aca3-fc1d356858ea")
-		(property "Reference" "R6"
+		(property "Reference" "R4"
 			(at 63.5 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21384,7 +21384,7 @@
 		(instances
 			(project "rpi-canfd-pwr-hat"
 				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
-					(reference "R6")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -23201,7 +23201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2031713-1952-460f-afe2-b166a04fbb4e")
-		(property "Reference" "C36"
+		(property "Reference" "C8"
 			(at 76.454 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23331,7 +23331,7 @@
 		(instances
 			(project "rpi-canfd-pwr-hat"
 				(path "/35b6363d-fbe9-4c33-b2ab-05d20bd8dec5"
-					(reference "C36")
+					(reference "C8")
 					(unit 1)
 				)
 			)
