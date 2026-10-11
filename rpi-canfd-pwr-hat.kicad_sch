@@ -7,7 +7,7 @@
 	(title_block
 		(title "RPI CAN FD Power Hat+")
 		(date "2026-04-11")
-		(rev "01")
+		(rev "02")
 		(company "Rémi Ait-Younes")
 	)
 	(lib_symbols

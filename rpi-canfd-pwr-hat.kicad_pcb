@@ -10,7 +10,7 @@
 	(title_block
 		(title "RPI CAN FD Power Hat+")
 		(date "2026-04-11")
-		(rev "01")
+		(rev "02")
 		(company "Rémi Ait-Younes")
 	)
 	(layers
@@ -23301,7 +23301,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "Rev 01"
+	(gr_text "Rev 02"
 		(at 185.75 83.75 0)
 		(layer "B.SilkS")
 		(uuid "43632040-4406-4bd6-af18-b55d323b0a61")
