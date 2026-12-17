@@ -16,11 +16,14 @@ Non compliant RPI Power HAT+ with an IMU and a CAN FD interface
 
 ## Top preview
 
-<img width="1008" height="870" alt="image" src="https://github.com/user-attachments/assets/8fd4dbd8-26e3-4c22-9c6d-9110f203c8f0" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1458" height="865" alt="image" src="https://github.com/user-attachments/assets/645f2835-cabc-422f-81fb-46d9176b03d2" />
-<img width="997" height="700" alt="image" src="https://github.com/user-attachments/assets/47b4ee7f-ea82-4f1f-9028-138f13f739a1" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
+
+![Board render](docs/render_1.png)
 
 ## Pictures
